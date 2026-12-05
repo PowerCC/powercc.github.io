@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 1,
+  "revision": 2,
   "default_locale": "en",
   "events": [
     {
@@ -41,6 +41,46 @@
           "time": "00:00:00"
         }
       }
+    },
+    {
+      "id": "christmas_2026",
+      "enabled": false,
+      "name": {
+        "zh_CN": "窗边平安夜",
+        "zh_TW": "窗邊平安夜",
+        "en": "Christmas Eve by the Window",
+        "ja": "窓辺のクリスマスイブ",
+        "ko": "창가의 크리스마스이브",
+        "de": "Heiligabend am Fenster",
+        "fr": "Réveillon à la fenêtre",
+        "th": "คืนคริสต์มาสอีฟริมหน้าต่าง"
+      },
+      "description": {
+        "zh_CN": "活动期间可用游戏内金币购买 6 种新水族、6 款水草、8 件摆件与 3 款鱼缸主题。",
+        "zh_TW": "活動期間可用遊戲內金幣購買 6 種新水族、6 款水草、8 件擺件與 3 款魚缸主題。",
+        "en": "Shop for 6 new fish species, 6 aquatic plants, 8 ornaments and 3 aquarium themes with in-game coins.",
+        "ja": "新しい魚6種、水草6種、飾り8種、水槽テーマ3種をゲーム内コインで購入できます。",
+        "ko": "새 물고기 6종, 수초 6종, 장식 8종, 수조 테마 3종을 게임 내 코인으로 구매할 수 있어요.",
+        "de": "Kaufe 6 neue Fischarten, 6 Wasserpflanzen, 8 Dekorationen und 3 Aquarienthemen mit Spielmünzen.",
+        "fr": "Achetez 6 nouveaux poissons, 6 plantes aquatiques, 8 décorations et 3 thèmes avec les pièces du jeu.",
+        "th": "ปลาใหม่ 6 ชนิด พืชน้ำ 6 แบบ ของตกแต่ง 8 ชิ้น และธีมตู้ปลา 3 แบบ ซื้อได้ด้วยเหรียญในเกม"
+      },
+      "schedule": {
+        "recurrence": "annual",
+        "time_basis": "device_local",
+        "start": {
+          "month": 12,
+          "day": 5,
+          "time": "00:00:00"
+        },
+        "end_exclusive": {
+          "month": 1,
+          "day": 1,
+          "time": "00:00:00"
+        }
+      },
+      "eventImage": "https://powercc.github.io/fishfish/images/christmas-cover-three-themes.webp"
     }
   ]
 }
+
