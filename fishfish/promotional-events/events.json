@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 4,
+  "revision": 5,
   "default_locale": "en",
   "events": [
     {
@@ -56,14 +56,14 @@
         "th": "คืนคริสต์มาสอีฟริมหน้าต่าง"
       },
       "description": {
-        "zh_CN": "活动期间可免费使用 3 款鱼缸主题，并用游戏内金币购买 6 种新水族、6 款水草和 8 件摆件。",
-        "zh_TW": "活動期間可免費使用 3 款魚缸主題，並用遊戲內金幣購買 6 種新水族、6 款水草和 8 件擺件。",
-        "en": "Use 3 aquarium themes for free and shop for 6 new fish species, 6 aquatic plants and 8 ornaments with in-game coins.",
-        "ja": "水槽テーマ3種を無料で使えます。新しい魚6種、水草6種、飾り8種はゲーム内コインで購入できます。",
-        "ko": "수조 테마 3종은 무료로 사용할 수 있어요. 새 물고기 6종, 수초 6종, 장식 8종은 게임 내 코인으로 구매할 수 있어요.",
-        "de": "Nutze 3 Aquarienthemen gratis und kaufe 6 neue Fischarten, 6 Wasserpflanzen und 8 Dekorationen mit Spielmünzen.",
-        "fr": "Profitez de 3 thèmes gratuits et achetez 6 nouveaux poissons, 6 plantes et 8 décorations avec les pièces du jeu.",
-        "th": "ใช้ธีมตู้ปลา 3 แบบได้ฟรี และซื้อปลาใหม่ 6 ชนิด พืชน้ำ 6 แบบ กับของตกแต่ง 8 ชิ้นด้วยเหรียญในเกม"
+        "zh_CN": "活动期间可免费使用 3 款鱼缸主题，并用游戏内金币购买 6 种新水族、6 款水草和 8 件摆件。\n\n另有限时付费礼包「圣诞老人·金铃巡游」。一次购买，永久解锁金铃圣诞老人、星镀皇家雪橇、银角领航驯鹿和金箔礼物宝箱。",
+        "zh_TW": "活動期間可免費使用 3 款魚缸主題，並用遊戲內金幣購買 6 種新水族、6 款水草和 8 件擺件。\n\n另有限時付費禮包「聖誕老人・金鈴巡遊」。一次購買，永久解鎖金鈴聖誕老人、星鍍皇家雪橇、銀角領航馴鹿和金箔禮物寶箱。",
+        "en": "Use 3 aquarium themes for free and shop for 6 new fish species, 6 aquatic plants and 8 ornaments with in-game coins.\n\nThe paid Golden Bell Parade pack is available during the event. A one-time purchase permanently unlocks Golden Bell Santa, the Gilded Royal Sleigh, the Silver-Antler Reindeer, and the Gilded Gift Chest.",
+        "ja": "水槽テーマ3種を無料で使えます。新しい魚6種、水草6種、飾り8種はゲーム内コインで購入できます。\n\nイベント期間限定の有料パック「サンタの金の鈴パレード」も登場。1回の購入で、金の鈴のサンタ、金飾りのロイヤルそり、銀角の先導トナカイ、金箔のプレゼント宝箱を永久に解放できます。",
+        "ko": "수조 테마 3종은 무료로 사용할 수 있어요. 새 물고기 6종, 수초 6종, 장식 8종은 게임 내 코인으로 구매할 수 있어요.\n\n이벤트 기간에는 유료 상품 ‘산타의 황금 종 퍼레이드’도 구매할 수 있어요. 한 번 구매하면 황금 종 산타, 금빛 왕실 썰매, 은빛 뿔 선두 순록, 금박 선물 상자가 영구 해제됩니다.",
+        "de": "Nutze 3 Aquarienthemen gratis und kaufe 6 neue Fischarten, 6 Wasserpflanzen und 8 Dekorationen mit Spielmünzen.\n\nWährend des Events ist auch das kostenpflichtige Paket „Parade der goldenen Glocken“ erhältlich. Ein einmaliger Kauf schaltet den Goldglöckchen-Weihnachtsmann, den vergoldeten Königsschlitten, das Führungsrentier mit Silbergeweih und die vergoldete Geschenktruhe dauerhaft frei.",
+        "fr": "Profitez de 3 thèmes gratuits et achetez 6 nouveaux poissons, 6 plantes et 8 décorations avec les pièces du jeu.\n\nLe pack payant « Parade des clochettes dorées » est disponible pendant l’événement. Un achat unique débloque définitivement le Père Noël aux clochettes dorées, le traîneau royal doré, le renne de tête aux bois argentés et le coffre à cadeaux doré.",
+        "th": "ใช้ธีมตู้ปลา 3 แบบได้ฟรี และซื้อปลาใหม่ 6 ชนิด พืชน้ำ 6 แบบ กับของตกแต่ง 8 ชิ้นด้วยเหรียญในเกม\n\nแพ็กแบบชำระเงิน «ขบวนระฆังทองของซานต้า» มีจำหน่ายในช่วงกิจกรรม ซื้อครั้งเดียวเพื่อปลดล็อกซานต้าระฆังทอง เลื่อนหลวงเคลือบทอง กวางเรนเดียร์นำขบวนเขาเงิน และหีบของขวัญปิดทองอย่างถาวร"
       },
       "schedule": {
         "recurrence": "annual",
