@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 2,
+  "revision": 3,
   "default_locale": "en",
   "events": [
     {
@@ -56,14 +56,14 @@
         "th": "คืนคริสต์มาสอีฟริมหน้าต่าง"
       },
       "description": {
-        "zh_CN": "活动期间可用游戏内金币购买 6 种新水族、6 款水草、8 件摆件与 3 款鱼缸主题。",
-        "zh_TW": "活動期間可用遊戲內金幣購買 6 種新水族、6 款水草、8 件擺件與 3 款魚缸主題。",
-        "en": "Shop for 6 new fish species, 6 aquatic plants, 8 ornaments and 3 aquarium themes with in-game coins.",
-        "ja": "新しい魚6種、水草6種、飾り8種、水槽テーマ3種をゲーム内コインで購入できます。",
-        "ko": "새 물고기 6종, 수초 6종, 장식 8종, 수조 테마 3종을 게임 내 코인으로 구매할 수 있어요.",
-        "de": "Kaufe 6 neue Fischarten, 6 Wasserpflanzen, 8 Dekorationen und 3 Aquarienthemen mit Spielmünzen.",
-        "fr": "Achetez 6 nouveaux poissons, 6 plantes aquatiques, 8 décorations et 3 thèmes avec les pièces du jeu.",
-        "th": "ปลาใหม่ 6 ชนิด พืชน้ำ 6 แบบ ของตกแต่ง 8 ชิ้น และธีมตู้ปลา 3 แบบ ซื้อได้ด้วยเหรียญในเกม"
+        "zh_CN": "活动期间可免费使用 3 款鱼缸主题，并用游戏内金币购买 6 种新水族、6 款水草和 8 件摆件。",
+        "zh_TW": "活動期間可免費使用 3 款魚缸主題，並用遊戲內金幣購買 6 種新水族、6 款水草和 8 件擺件。",
+        "en": "Use 3 aquarium themes for free and shop for 6 new fish species, 6 aquatic plants and 8 ornaments with in-game coins.",
+        "ja": "水槽テーマ3種を無料で使えます。新しい魚6種、水草6種、飾り8種はゲーム内コインで購入できます。",
+        "ko": "수조 테마 3종은 무료로 사용할 수 있어요. 새 물고기 6종, 수초 6종, 장식 8종은 게임 내 코인으로 구매할 수 있어요.",
+        "de": "Nutze 3 Aquarienthemen gratis und kaufe 6 neue Fischarten, 6 Wasserpflanzen und 8 Dekorationen mit Spielmünzen.",
+        "fr": "Profitez de 3 thèmes gratuits et achetez 6 nouveaux poissons, 6 plantes et 8 décorations avec les pièces du jeu.",
+        "th": "ใช้ธีมตู้ปลา 3 แบบได้ฟรี และซื้อปลาใหม่ 6 ชนิด พืชน้ำ 6 แบบ กับของตกแต่ง 8 ชิ้นด้วยเหรียญในเกม"
       },
       "schedule": {
         "recurrence": "annual",
@@ -79,8 +79,7 @@
           "time": "00:00:00"
         }
       },
-      "eventImage": "https://powercc.github.io/fishfish/images/christmas-cover-three-themes.webp"
+      "eventImage": "https://powercc.github.io/fishfish/images/christmas-cover-three-themes-square.webp"
     }
   ]
 }
-
