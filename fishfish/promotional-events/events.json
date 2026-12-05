@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 3,
+  "revision": 4,
   "default_locale": "en",
   "events": [
     {
@@ -79,7 +79,7 @@
           "time": "00:00:00"
         }
       },
-      "eventImage": "https://powercc.github.io/fishfish/images/christmas-cover-three-themes-square.webp"
+      "eventImage": "https://powercc.github.io/fishfish/images/christmas-cover-parade-illustration-512.webp"
     }
   ]
 }
