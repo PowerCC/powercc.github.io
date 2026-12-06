@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "revision": 15,
+  "revision": 19,
   "minimum_app_version": "1.0.12",
   "catalog": {
-    "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r15/catalog-r15.json",
-    "size": 102723,
-    "sha256": "ebb1e45a4fd120e4f7393dd9175fbdd2dd0e9abcd4b4da95f7a1fd4b055c94f9",
-    "signature": "Bgcem1JfZg+3dGv6S+kzrgSPq8lJHhaB8QcdzqVlgQSoVhFx+MQ69mjVY0pBvjqaog3aGGzilZZKRC2kLRIx9BaoNmnXHKmBOaPlQp8EKqXGMZpK4YKK2oIscrRKIvr2f18dB3bd+2ky3Kn0vK/RH+0cugsrHlSEiuLzH5qfeL6epbMPfjegn1w/CK0CMN6woz6LD/9yFmsQ9F3kozTjPgQHeUJiDNMAHl1GQart9yx03ScPi9uP8SAZN1Wa24J96oChoJaCNov8EHLAoQorlq6/QWB9s/FR9NDqPTb5hH1RynpfB4GF0drrmRLpeB5vN5Gbb8FB8SC/Knfb/n70jEd4r3JGmARdHlKJD8VTkvS2TCcINrnKDo+w1YlKB9vzcywfPDIHjaGpzYVV0OPbKH7t9U8CHc/GqW1OUmbqTXEPX5EOQsOxF+byuXx0L1u5iUFC0wM9gNCm/Y+Mzv1Ee+6QGqP/65lwa62HpACdtPz4AkpboB9Em8v8AZYerJnk"
+    "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r19/catalog-r19.json",
+    "size": 179122,
+    "sha256": "3b96d6787658456597461895879f1f5bbb182f3b6d1daaee9e215563b9218cc8",
+    "signature": "QZLKgq3b7/1iNwHfjkwZ51OLP41iAUu0bbNOcpg4XmRzqyTt1Ub06KHGe71+CY8/bvsOBI7f/UkCKQMt4+YyjRfTe+EvysfrBjgjaqHIyQNDo5O3+RcjJDNGSWnZ47X7LUTwh0lq55yQtwnECpAvOkRRuYDDHu63Uo1XImknaBr/eBpyIML4Tw1mDg1h2YT4srsbaFera7jpsCeCdBV+qc2isW4oF+rWeM400dRWYrzZa8MYva8d2x8KEHh159xV9EmEbIy+ad/ZbaLzEvcoziE0AelPzuLZ3FbcLULsXq7PqrLlAaaa4cRbRAtDVXyXVrS74i/z8/GdIjumIwuf0p/ezEhpYiq/73oRPIXqT/P1/wvqTMUNM/NWVw8uzitMOUMd9TuwVABBbnjboVHpnMARAlMtcINdBbBPOQB/Amo1f7u/F2/FbwJaRbbQ0MFnT3CfA4RQVasQAD57vom9JMAM9xzAOLw7fHem09NIdUsfuMac574L6xZpAUUhl4BR"
   },
   "packs": [
     {
       "pack_id": "freshwater_trio",
       "pack_version": 2,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r15/freshwater_trio-v2.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r19/freshwater_trio-v2.pck",
       "size": 550064,
-      "sha256": "c25cfc6b9dee5f6dcdcf603034b69e0c4025dfc8de4a14be76d3ad7276547472",
-      "signature": "ZEeA1x32RnTZX1XgXKLcvT/lzuoTvNs8CjOS7ztOBl4NM6Q+/h4+DnHJjNyCZOxvgh+uDg0HeUrpxprUg2APWMu2ClPDAT0uM7g7X6LQ2FaHk8cybPiJds5xxrGdo+qsHdmUO4Un8BNsGsgS6uZbWA2EZbvmEehpG4ui9rTpY+DnoBSdpCVk971vs0nEhXec9nnxyOmFwRVW8PTRTAi/97HACJwb4iMwfEpuh/UMf/mFT2hVXd6lod4J81vAwFCBxGDt5CwZTTTVPVhcoLPJkv3cEnqWMvT2wiRzPqoS4Ta1HXDVs/bhPQAcwk07Rq/C+ajZ15Owowhru9QNStz0XRpKmvhKBOydo+QAEg1QZYNm5ZCjO7kEouhfS/2Rin7X1TUN7Afl/qALSCLiCbkJGJfJB9OCSpkoNiJULodsRKMPTezTVkinq/+ivO4dVwkKinmoQUnjU3AHcGIuxE1yJDJ71pCPKwE+uzyApP1ozCyVP1YBkelxi5zljlT5aCUg",
+      "sha256": "bb57e941544e17a1da4c98e8f81712219b17d8a9ee97f0bdc46638cf8cb5de9f",
+      "signature": "LgEgmPXMerWyIcG7vJabRLOa9DBHIIegPC2VZSjfCLBx4BlkDsJu5BT/OAPmnIcMNbDyG8hzy/9qlP7+CdpGNntVfkKanoYQi59RHr8BGvdh1asuSdmeXbbSwOWaJhHxFe4/uIui1Kbc/GHE97y8VynThbCbqxIAX+L/AdZq0oxBiBtTg5iYpN/0zQ/6sX5W153ZC2fEG5xydQL5BG03WzFyOLpvtkrPHoPwzsOkIfSjdvRlle3FagmXiVbuZGlQv5KuBUBVTgPVIf/0WJEFSDwCJFZpTiICRc2rflTB+hZglzEttvFa1QVaSi1rnyixVNCfLuGb5TpDJre36zZ6XtsNY10bwvxCxphpKTKH0pEnJaOQgPaCHof+HTL5hlv5y9KjLkZvWC5uZ93tk2NCqe2p8JcaTkmnTXm19n9TcroZSYNz52j3kLFg4ABwCiXu/EvLN66dTM5V/bWf2NHQM0Puq5SYvZaXdkotFBi2HVTQ0uMWpIDRN86TBMBcfWT+",
       "files": [
         "res://dynamic_content/freshwater_trio/assets/celestial_pearl_danio_adult.webp",
         "res://dynamic_content/freshwater_trio/assets/celestial_pearl_danio_fry.webp",
@@ -32,7 +32,7 @@
     {
       "pack_id": "aquatic_garden",
       "pack_version": 1,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r15/aquatic_garden-v1.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r19/aquatic_garden-v1.pck",
       "size": 1147264,
       "sha256": "70d5acce00fc315b374b07c62967abc493a55263164920d12bc2cce9d764c25c",
       "signature": "UuG/JbCTzu6XMn50yoqJ9C18SAWo9D/9gmRGN+IEl3a8NbCSoREibnvY4nLJnFnHhca23zt2zMSHkcrruYXOG5w/x8Pnr9MWITVYASNZkki+pfuwNvdj1et6H7XzHuIbjImtjY2mAzes3sZtuK1t1Dsdk3O3kXdLyrJPF8TJ1vXNsam3Fxnl+aLxC25gUbMpR52kC0bCtupya4ylSoqEwCfn6m7MGrqdc5CkR0xKfEHris64np61+eP4Cjz2zfrcTT6bVOh0VMJ2covVhOTMrQ5yHK/UaiRp8HE8F8usYyUHQgaufQvavb3RbgCtqwwfX1toaJEVwxn+Uo4FVuB9AUXs3hIWelMZB0WauF1IjFbpnkrimbJOhhexzswGwjSapDQxJj/I6vuYdaCuHy2KcZ6d2q8WO0BkFHsvIuGvxviFPsV/KkqJtHC3Y/DFY1fpC112paQXM4qMPV0sxyzQe8n15rNQpcIroUjb/3qJz27E8DvNSaJ2q4D8d2TcqEWh",
@@ -53,7 +53,7 @@
     {
       "pack_id": "fresh_aquarium_feed",
       "pack_version": 1,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r15/fresh_aquarium_feed-v1.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r19/fresh_aquarium_feed-v1.pck",
       "size": 211628,
       "sha256": "60a039713be3a64f0543a16a153461ca55ddd87221f0d5ee402e08fcd64a3f0d",
       "signature": "H+MdRALDfW2i8MABUlXRwg+fnPbgWhTOmUxoDz9PjoLlAnf9Xbw8k+gIURGtnQmPeTBMoqszpGcOL7g+PWDugvPPhNDNZfWCpPv6qSHTW4tzwImzQVgPoOYdSoeudzcNNES2BeLaEDe+lmUC7JdGrvBZZCCx0UB5hFW8RJUjadS9VUyZk/dkVIRCe+z3/HQiq1ZTNLgljXInrm93cY+oTyO/0BJVesn1szFGgc6wc0ja5kdgKuyHXxPVMttyY059UBW0IqkZcbd6Z018ET2NnGLoVPCHpratkrIsgpnnToqgCZSuASLucph481STTaCNb80imx5QOTQ81yQ1KfUrnYah5A2RTfgwb7B0kwDpwJ7j9HtBZEW3KoOwT/QrWo0UQJ0ajEnxjG/UMjRyqO6QQlMEHJ7agUOz9OSP9BYtN/DasNH/zQxShbjFNw34s6SXcIFtkRYbtfbWhYhU6w07nOoSx7O9aDmQGMidCY9us215c+dde4HTMu+7w+sK2405",
@@ -66,7 +66,7 @@
     {
       "pack_id": "candy_ornaments",
       "pack_version": 1,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r15/candy_ornaments-v1.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r19/candy_ornaments-v1.pck",
       "size": 192284,
       "sha256": "bd3919e5a6da945245e1ea36cf3316def3ad0e01277dd893758ecace57716ac0",
       "signature": "VtQEihJ65AOhXVc0IlFx1BPHd18W6o5HnWrIvSMsb8/KS6RvScC3Z7z20c/5DWlSRjM8N1n87sI9JhjfTjyY5u09AMsWNqIH38lTofZ5ZtXin3fCBqTDPLLWyFEtgqIJyDuW6Qj6PiLJAOeuP1VP65EL3r6JRSEW3mSBAOvVd73dnxkv7xAhJsh66oCj6liOBBtb7JwxUfcygw47BPmYReocvEjjCn4XqSQyVcDZC6y4vd1fCessjOLJpafYHg1eMY2fbJM7XGA1cYc7EZkVW36FIpFaYiQOKyPf1V5k7o1K//eJZhERtclUDD9qNh6VYe1S6qUOi92ZNPOWs7/sa0sICBYxZp1tNyo3j9jHQsYmpcJBU3/aCWNTzlSgLmpUb2hTG+X4+6bFP2t3xRMel12Jb4D4r4Lq3j3xMC7Xn35TWnVMV010whopya2XErjFky8b/domh++pKtQcSnJDpVS7FISHGkXg+Q4mgy5F2U1uMGpLpFIla/w+VFo0dNwU",
@@ -79,7 +79,7 @@
     {
       "pack_id": "candy_workshop",
       "pack_version": 4,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r15/candy_workshop-v4.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r19/candy_workshop-v4.pck",
       "size": 2210412,
       "sha256": "2cedfb2abf9ec59dc2ec1f09dec7383dc98e28b2fbb733a4e3ea5bcb7607fa46",
       "signature": "TBnyDJntpYFxlKDDA6u43wNGhLswZzybkXnYDNrbtgevsb3ytHbOp1Nl7N+h3POtGkBIfN78UtBRjlUEjbhVPfx6OzObt4woB5jrrQyKuldzcEFIdKfD5RydqEa7HmMas0mAz8lR3CeY+BN5l5jx9ygphrWwKDENDWaYrhhJCSpGw6lMBbjJPT5oAyslR4gCH7lBY+E5LH123d2l8BCFkDQFsyrpgRxDcc+HBHTBx/aJKMhlSW3fx3aGAsbvMbGvV+Xwzl7xuWAVsbWl3f5dOVJyNQE4/+Kus8mn75iYdudakjPD8yVdevaVmcOdaRk1pkh2hYvIub6FhJ4mEwXyA1zisxz1Nb7hDhKN+fbfw7A+uOfrqvrVgFOzPAYK9Z4I7qOh4OujOdTLhxPv9WgH9mMcz5X5+eQX/WtOxP4ivP9wCY9qB0Zu3ALzHRiAwORDzzhVj/pZW0Y/uNBexsXOC6z5+JZ6zBUgBvypqml3C1LRlQgyamUq/nRp5jL7H2xN",
@@ -92,10 +92,10 @@
     {
       "pack_id": "small_barb_collection",
       "pack_version": 1,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r15/small_barb_collection-v1.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r19/small_barb_collection-v1.pck",
       "size": 874976,
-      "sha256": "16c1d6288509d8d07ac0c5c4487c9b03344a51fe7ce8221795dd7a78c4f9cec0",
-      "signature": "hJU+CL68ntUIgNvvFsa2ZKJh1UwpSw1sFITEze5zf/t/JLd/pCCNcZvGkUWSMmvpm7FAvScZVa3dk0Mp5jdJC99gA8xsN08/Z1+mRA/tahTIK/a50N+ld4CJIsIHRiZEm6tBJSNxuo4Ju0EK8NCMxUQnl8eGNGOW76jXmHprvn2DfiPJLA+76kAu4Q3/psvRyetIjHZI4m/ibc2AG57udp+tTi4bRPP7qrc6wAff0hS4k3JDbYBtI/Rbn+ACWMlZ731fyYmNsx4hTOtq/a0Db6U2I8nOY3wTRrThfesMih60ZHGDRkMAi8d6WKjbYL8+XMwlZ30j1q2KeYYjAK5pE9HlwfbgYNIxsa2ZqmY3yIP0gqWsCTrUR4QZrMnlCSx2HGw7aB/3MruWe5P/7lrlybjzl6rExJORIX4EdO/5jRTpCjD7Z8Wcana1lop8AVW6cTUikpAusCYjW1g1RgyNzuxL3MHZjxfXAxOsHEbF6fZlVvTmREhUjyGGMafkpFSh",
+      "sha256": "97cad8389f102c7af144b4e692c95063a485cbe91ff818bd2555c232e4d71b89",
+      "signature": "rPypmw3YprXkjecFEYLgfFdob62l2UCYaCE30Y7Wj5a6Czmad4XkOm2eUfTVBGo/I7oN1TY4pas9T4slwoq+0OEwNC4CY/aT2sBNlWKx3y74EI5CqkwIRME236vL7/Hy/gAUkd6KlFJ5l9H5wsvIdG8EzeZMSWUfQc42zA6pl5WFKOa7vqAuaMaEehdmD61wi6YK6DTuwD+OvwgTxr7MPPx1nWbpN+4PTvqeC2++TzSkP1UOffCliRfi5rsSdAIykYSMEY3wJlZ6MOH+S5tagn1rTYDUKh3MGb4xKtjE9mnkN+CO6fE7fy8NjviqFCvp6boGaOeyQ7pwV58S3JQ3EE3F8dLSavjwft//MJhhFVZQTV4TvEs4Hq/2ZrH2a8Rc1Uj8yRjnyUXd06p3JpqpnQT01XNx+ojd/2bbPCF7uuZFM+GSh6hK6jeQmxrmL9giTObGCl3g/A7bIUSSbf3HWcDAoO7PXruXnSO/Qg/qONxvV+bV3xWjBxD/wujVUCax",
       "files": [
         "res://dynamic_content/small_barb_collection/assets/black_ruby_adult.webp",
         "res://dynamic_content/small_barb_collection/assets/black_ruby_fry.webp",
@@ -117,7 +117,56 @@
         "res://dynamic_content/small_barb_collection/assets/rosy_longfin_juvenile.webp",
         "res://dynamic_content/small_barb_collection/catalog.json"
       ]
+    },
+    {
+      "pack_id": "christmas_2026",
+      "pack_version": 3,
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r19/christmas_2026-v3.pck",
+      "size": 9253812,
+      "sha256": "19b607c1a9cfef8b01d52860fe217477127426c6d4d72c1a74eb22ed4552848b",
+      "signature": "tr/m6zDYmm1tZt/mhjBWZmwgDCtHaHVODPuA7g8qEcrAx/5k+K31TVoYqG13plYD2aPQKsAQr5USkZsLgqW5LDYQ2RoZGZMWCeaigMbEpXXKNP9G+moDaD7m0GKa6EdO9P7ScScwnKSNTUcB+nf3PvHnhxh4oTKcHyhE/wMMxhvf4e5/PuO0SDy2Jikhi8K5TsZ5y8Wuq9+N9QrUDbWvugtnx6zMxlzmhwQF6Hobw1eBFqiL09auDhOUSKGpOhMV08RaD0KpFNDZCxDA4x3w2dSO2qnp9iiIIoEnseFaieboCVa2xhVN+RIjTb7tnTyPDmhFtiKETRCRww2fLVpokFMKPwaHWKEVhxRzrO1y3RPI5uRGqc4muUFgweWxmGDSzc8E2IQTFNIzRrGH/NTlUQXQbLuyep8aseKHQ3qJ4K5TAHL/v/xcaR64ULxmWRQ8glOBOMWCnbeb78hpYSYjafF4vVbqctW6ilf1CeG3+OHrqVRWa6zykZd6oTvBp9Ee",
+      "files": [
+        "res://dynamic_content/christmas_2026/assets/bloodfin_tetra_adult.webp",
+        "res://dynamic_content/christmas_2026/assets/bloodfin_tetra_fry.webp",
+        "res://dynamic_content/christmas_2026/assets/bloodfin_tetra_juvenile.webp",
+        "res://dynamic_content/christmas_2026/assets/boesemans_rainbowfish_adult.webp",
+        "res://dynamic_content/christmas_2026/assets/boesemans_rainbowfish_fry.webp",
+        "res://dynamic_content/christmas_2026/assets/boesemans_rainbowfish_juvenile.webp",
+        "res://dynamic_content/christmas_2026/assets/cedar_morning_glow_background.webp",
+        "res://dynamic_content/christmas_2026/assets/cedar_morning_glow_frame.webp",
+        "res://dynamic_content/christmas_2026/assets/christmas_eve_window_background.webp",
+        "res://dynamic_content/christmas_2026/assets/christmas_eve_window_frame.webp",
+        "res://dynamic_content/christmas_2026/assets/christmas_moss_driftwood.webp",
+        "res://dynamic_content/christmas_2026/assets/christmas_post_office_background.webp",
+        "res://dynamic_content/christmas_2026/assets/christmas_post_office_frame.webp",
+        "res://dynamic_content/christmas_2026/assets/christmas_postbox.webp",
+        "res://dynamic_content/christmas_2026/assets/coral_red_pencilfish_adult.webp",
+        "res://dynamic_content/christmas_2026/assets/coral_red_pencilfish_fry.webp",
+        "res://dynamic_content/christmas_2026/assets/coral_red_pencilfish_juvenile.webp",
+        "res://dynamic_content/christmas_2026/assets/freshwater_butterflyfish_adult.webp",
+        "res://dynamic_content/christmas_2026/assets/freshwater_butterflyfish_fry.webp",
+        "res://dynamic_content/christmas_2026/assets/freshwater_butterflyfish_juvenile.webp",
+        "res://dynamic_content/christmas_2026/assets/frost_tip_anubias.webp",
+        "res://dynamic_content/christmas_2026/assets/holly_lantern.webp",
+        "res://dynamic_content/christmas_2026/assets/ice_blue_hairgrass.webp",
+        "res://dynamic_content/christmas_2026/assets/mini_reindeer_sleigh.webp",
+        "res://dynamic_content/christmas_2026/assets/pebble_snowman.webp",
+        "res://dynamic_content/christmas_2026/assets/red_neon_blue_eye_adult.webp",
+        "res://dynamic_content/christmas_2026/assets/red_neon_blue_eye_fry.webp",
+        "res://dynamic_content/christmas_2026/assets/red_neon_blue_eye_juvenile.webp",
+        "res://dynamic_content/christmas_2026/assets/seashell_gift_stack.webp",
+        "res://dynamic_content/christmas_2026/assets/shell_star_tower_tree.webp",
+        "res://dynamic_content/christmas_2026/assets/silver_mist_vallisneria.webp",
+        "res://dynamic_content/christmas_2026/assets/silver_tip_baby_tears.webp",
+        "res://dynamic_content/christmas_2026/assets/threadfin_rainbowfish_adult.webp",
+        "res://dynamic_content/christmas_2026/assets/threadfin_rainbowfish_fry.webp",
+        "res://dynamic_content/christmas_2026/assets/threadfin_rainbowfish_juvenile.webp",
+        "res://dynamic_content/christmas_2026/assets/warm_light_bauble_tree.webp",
+        "res://dynamic_content/christmas_2026/assets/warm_window_snow_roof_cabin.webp",
+        "res://dynamic_content/christmas_2026/assets/winterberry_red_rotala.webp",
+        "res://dynamic_content/christmas_2026/catalog.json"
+      ]
     }
   ],
-  "signature": "NKZhYMb0h+CpO/xRZ14wvI83btRDY5eVEsaB/q0JogjmjwZcuBm/6EExCFHpLlSZ+2rLR4z4JXqCO+tbI7lDEBENdz9pJRU7NS6Q77Qd1+1Nt2kY5UozFxrM2+QPOjW6BEWClHb8D7AcgSSIy7w0UXpznm/CIxDU9+HD9YictnaSNB5JFtxLrVE9RJYUz8XME6muBBsiUB/dmoP4fAF27v5DwiMidGxFQzUs/06Akmx3KVNhxRAubn+L9DkCA2TUnlSN0s5DheyHh/nt4PlBd/x0YxFTKvFJVYot6EVfnZLyGnLexbw0rfiYsVlg49PwrdFGNAByQPtPzaBhibzdnSN6JmXriM8u7FN4gmgHWTFxdt68s/qqk5Xnvkq+h9j1vygGJ8OVkyhCxW9z01PbIvT+H7325p/qGvFqw6t9HAuacR7uBNi05tAQXTREv6OaSSg7XdAc9UyPq6frUJZjg1hqZmuK9rZDf/N6qoKNcb6zy5iPtrE+dqy7Z12dN/xO"
+  "signature": "KLnE1gSJtjOUGYGSNYr3ZQYXbgo2L6afin/1xGA1uVOy3pv+pNHW2lYg1an+tz/rcQ4RMjLlnWr0EUqFBrni6ipfaTrTtwSCmCHkfgv/t/8nBQM7E2dUFM17YYFz9Jqh/NWE2j4YsXEChPP3HY4Uw4BT+W/gxzxdZfKotE4ZGFCx6j7Cgsp6M4ngBUbGJzt0996Wplku8hcLY6iNqHVv0zfoapM/FpqMdDKsPk4em/32J/SnaQlOm6aTGUQgZ6ouB2n/C6TbWBf58Yy3oJJaow4ILNMHHhAKec4bvlU6Kk/Go9NpSNQiubPx/rm1h5uXNM5hivB+HWR0/6gHo7ln5CzOSri5nO9vlImCBzFNTWH3uw4rjYpLSAX+s5Eu2wny2KBQ+0a2liq/UNRjnHNw+v6N5wEiSPrCju3V+xY9w2lsU9/86z05h99RHij+4aM2FDloBmYLlqgSSxsTVjKc05avsnaz8Q7Fo73qFHeA/8V+Z6bXE5SVs44xuqajMFJY"
 }
