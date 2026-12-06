@@ -28,10 +28,19 @@
     }
   },
   "windows": {
-    "latest": "1.0.13",
+    "latest": "1.0.14",
     "min_supported": "1.0.5",
     "store_url": "https://apps.microsoft.com/detail/9pj5j2lpbqfv?hl=en-US&gl=US",
-    "message": ""
+    "message": {
+      "zh-CN": "「窗边平安夜」圣诞活动已开放。活动内容可在游戏内下载：免费使用 3 款鱼缸主题，并用金币购买 6 种新水族、6 款水草和 8 件摆件。\n\n限时付费礼包「圣诞老人·金铃巡游」一次购买可永久解锁 4 件摆件：圣诞老人、雪橇、驯鹿和礼物宝箱。\n\n优化活动弹窗，长标题会自动缩小以单行显示。",
+      "zh-TW": "「窗邊平安夜」聖誕活動已開放。活動內容可在遊戲內下載：免費使用 3 款魚缸主題，並用金幣購買 6 種新水族、6 款水草和 8 件擺件。\n\n限時付費禮包「聖誕老人・金鈴巡遊」一次購買可永久解鎖 4 件擺件：聖誕老人、雪橇、馴鹿和禮物寶箱。\n\n最佳化活動彈窗，長標題會自動縮小以單行顯示。",
+      "en": "Christmas Eve by the Window is now open. Download the event content in-game to use 3 free aquarium themes and buy 6 new fish species, 6 aquatic plants, and 8 ornaments with in-game coins.\n\nThe limited-time Golden Bell Parade pack permanently unlocks 4 ornaments with one purchase: Santa, a sleigh, a reindeer, and a gift chest.\n\nLong event titles now fit on one line.",
+      "ja": "「窓辺のクリスマスイブ」が始まりました。イベントコンテンツはゲーム内でダウンロードできます。水槽テーマ3種を無料で使え、新しい魚6種、水草6種、飾り8種をゲーム内コインで購入できます。\n\n期間限定の有料パック「サンタの金の鈴パレード」は、1回の購入でサンタ、そり、トナカイ、プレゼントの宝箱の4つの飾りを永久に解放できます。\n\n長いイベント名も1行に収まるようになりました。",
+      "ko": "‘창가의 크리스마스이브’ 이벤트가 시작됐습니다. 게임에서 이벤트 콘텐츠를 내려받아 수조 테마 3종을 무료로 사용하고, 새 물고기 6종, 수초 6종, 장식 8종을 게임 내 코인으로 구매하세요.\n\n기간 한정 유료 상품 ‘산타의 황금 종 퍼레이드’를 한 번 구매하면 산타, 썰매, 순록, 선물 상자 장식 4종이 영구 해제됩니다.\n\n긴 이벤트 제목도 한 줄에 표시되도록 개선했습니다.",
+      "de": "Das Event „Heiligabend am Fenster“ ist jetzt geöffnet. Lade die Eventinhalte im Spiel herunter: 3 Aquarienthemen sind gratis, 6 neue Fischarten, 6 Wasserpflanzen und 8 Dekorationen gibt es für Spielmünzen.\n\nDas zeitlich begrenzte Paket „Parade der goldenen Glocken“ schaltet mit einem Kauf 4 Dekorationen dauerhaft frei: Weihnachtsmann, Schlitten, Rentier und Geschenktruhe.\n\nLange Eventtitel passen jetzt in eine Zeile.",
+      "fr": "L’événement « Réveillon à la fenêtre » est ouvert. Téléchargez le contenu dans le jeu : 3 thèmes d’aquarium gratuits, 6 nouvelles espèces de poissons, 6 plantes aquatiques et 8 décorations à acheter avec les pièces du jeu.\n\nLe pack payant « Parade des clochettes dorées », disponible pour une durée limitée, débloque à vie 4 décorations en un achat : Père Noël, traîneau, renne et coffre à cadeaux.\n\nLes titres longs tiennent désormais sur une ligne.",
+      "th": "กิจกรรมคืนคริสต์มาสอีฟริมหน้าต่างเปิดแล้ว ดาวน์โหลดเนื้อหาในเกมเพื่อใช้ธีมตู้ปลา 3 แบบฟรี และซื้อปลาใหม่ 6 ชนิด พืชน้ำ 6 แบบ และของตกแต่ง 8 ชิ้นด้วยเหรียญในเกม\n\nแพ็กแบบชำระเงิน «ขบวนระฆังทองของซานต้า» มีจำหน่ายแบบจำกัดเวลา ซื้อครั้งเดียวเพื่อปลดล็อกซานต้า เลื่อน กวางเรนเดียร์ และหีบของขวัญเป็นของตกแต่งถาวร 4 ชิ้น\n\nหัวข้อกิจกรรมแบบยาวย่อให้แสดงครบในบรรทัดเดียวแล้ว"
+    }
   },
   "message": {
     "zh-CN": "• 新增引鱼玩法：轻点水面聚拢同种鱼，按住拖动可引导鱼群。\n• 新增 6 款小型鲃鱼，以及收录 6 个品相的「樱桃鲃·流霞珍藏」。\n• 水草、鱼粮和摆件卡片更清晰，优化水族日记和购鱼提示中的品相名称显示。",
