@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "revision": 18,
+  "revision": 20,
   "minimum_app_version": "1.0.12",
   "catalog": {
-    "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r18/catalog-r18.json",
-    "size": 180664,
-    "sha256": "3198c59dbe6dcde561fcf48783a3b48a3c5314d12186570ab175533973a2b4fd",
-    "signature": "l5LFzknbmdWQayezpRkfEMogeMxeg05sC2OkdGcMYPIADRe3GpF5SLPKMSIy1roXwkbUxm4MWavHpnOBQ++phkyzRfITjzjPBPMq1tQjq8MxwgtWhuH7TqZYvjx9xDdZKYtZi7oHARpeMpF9MtgOFalj+j8wAjS33RC011mpMNl2GqwRsnUCDESGa5aql/QT7bLHunMJCxqXaDkhtnLfq+80yRdlZtEHflR1cbwiFZu0m5OcM8LeBTJtEXeai7GFTF9yHYpu192N99WE5/fVop6Xe0+gKl8Fck/wUZdy8G+LGaltZ49mE+TDs15BNj1bJ7ZMnkAObsw7IrzzLInCZN8OCddkdAgs+417IhomhUUZiLA7eYprBaca3PaCT7t8LwqXqEtpkYxFDuf4wv+2FkkumojeQd4G3ZAlKuibMHQlMoErd19G1imDhq3UreIJUBHPWc645dyjyO3bDsOirtJPMDX/djcT9Mhnnl8kzGTJf5OyPjmeMjoByJA+Ciqj"
+    "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r20/catalog-r20.json",
+    "size": 194360,
+    "sha256": "1dfccaa47f47fb4708e41bd41b9267dc16b0d2202bf8fe8c7bbfa60b7d0aeb56",
+    "signature": "ZguLywRP7lw+9CShC7E+/cmywdaGWEJfMJA2sbb1rJ5j37yi+jyKu/CZ0a7/HrETETdwD9JkyzZQHhZESsQZA1z5clhZ1GfGyHz/lj8vPN11EWirz7kSRamS51dUPYn8qwnTZsmTJMmdflbHa+CsUeG0C4U0CUksEyew1r3ETRzygrTj8erlOn5SJTF2A9wcxxqTI9zXBQYH74Ocugv25J/k3lax4Oi6rb+eLpfwYAHWTurThoJC1Rr08/HOmOlmLJyW1UJ2MCgGx5eJMIfG8VHx0MXUNWE9Ntvlh4p9bCi3EeiFkzOYmvx7pjnQ0Sl/Hy/EyNz2g3gv5BZo+YvDbM2gmMIIQ/U8bBNekHRCD/r6BQrpeKzVMiz7JBDWL7mX8HUZBqUfy+/RnBQ72FYIf9Cg2TA2kT905DYFYJhcFJGKks2MbhTN7vgrovB6fLkj9y5UYlS1Vb+SSGeojN65yigOd1mVPrB+8pQjcIi3jq3DKG7GtpSA/JRnKD7kROHy"
   },
   "packs": [
     {
       "pack_id": "staging_smoke",
       "pack_version": 3,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r18/staging_smoke-v3.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r20/staging_smoke-v3.pck",
       "size": 2356,
       "sha256": "668b30cf1ee8014d9bedbd3f048e7e9cf5549fefa573444ea6688765d749d87c",
       "signature": "Q8GlbgnvS1ZwFdM6r86cabQZaR1gMEYchrBEYnlPFQO39aWGzYotngLEN1GPFCSfmEjghvLTlEB9IK4qrtxIg6zXpHwPt6H+wOqVEjpRRdlHMFS4DJ9FKjxQRTqIYPwdmT09KqBeLaXdfKWnaZrnBHweZ6s2hXSyHYnCsf7bhfrdWn/WDUJO4KtRukkj/+kjHQ8nITVFFvUxEorqqG2Hj+HjXsjNKDbX5qF+aTTMwHNUgkwHGAoUbOgR0Mlh1CI1/Mawf4yO9VGmFfieOVd2HypAa9Vi35bXW9iDKka+wzf9Kb7rtI7ZSTRvKF2Yrm+Zn3AoW89yWZ4wRBzLkVRQj7SciZ5NR3gM5GN+7tzthJdg8CkhB2/HQpp7N7yCf02G/IU1Nl3j/6RrRg+wR/dkkgOTq13qN6QI49Yp+c/ZWg0O1RUukUeX1mHBhJAnTHxEi91e0gYa6RHD9GuVXddws6d5IyUb1Nv9nOpxMYLkaaGB0rGm/sFjDQBNmlNMgAdC",
@@ -24,7 +24,7 @@
     {
       "pack_id": "freshwater_trio",
       "pack_version": 2,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r18/freshwater_trio-v2.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r20/freshwater_trio-v2.pck",
       "size": 550064,
       "sha256": "bb57e941544e17a1da4c98e8f81712219b17d8a9ee97f0bdc46638cf8cb5de9f",
       "signature": "LgEgmPXMerWyIcG7vJabRLOa9DBHIIegPC2VZSjfCLBx4BlkDsJu5BT/OAPmnIcMNbDyG8hzy/9qlP7+CdpGNntVfkKanoYQi59RHr8BGvdh1asuSdmeXbbSwOWaJhHxFe4/uIui1Kbc/GHE97y8VynThbCbqxIAX+L/AdZq0oxBiBtTg5iYpN/0zQ/6sX5W153ZC2fEG5xydQL5BG03WzFyOLpvtkrPHoPwzsOkIfSjdvRlle3FagmXiVbuZGlQv5KuBUBVTgPVIf/0WJEFSDwCJFZpTiICRc2rflTB+hZglzEttvFa1QVaSi1rnyixVNCfLuGb5TpDJre36zZ6XtsNY10bwvxCxphpKTKH0pEnJaOQgPaCHof+HTL5hlv5y9KjLkZvWC5uZ93tk2NCqe2p8JcaTkmnTXm19n9TcroZSYNz52j3kLFg4ABwCiXu/EvLN66dTM5V/bWf2NHQM0Puq5SYvZaXdkotFBi2HVTQ0uMWpIDRN86TBMBcfWT+",
@@ -44,7 +44,7 @@
     {
       "pack_id": "aquatic_garden",
       "pack_version": 1,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r18/aquatic_garden-v1.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r20/aquatic_garden-v1.pck",
       "size": 1147264,
       "sha256": "70d5acce00fc315b374b07c62967abc493a55263164920d12bc2cce9d764c25c",
       "signature": "UuG/JbCTzu6XMn50yoqJ9C18SAWo9D/9gmRGN+IEl3a8NbCSoREibnvY4nLJnFnHhca23zt2zMSHkcrruYXOG5w/x8Pnr9MWITVYASNZkki+pfuwNvdj1et6H7XzHuIbjImtjY2mAzes3sZtuK1t1Dsdk3O3kXdLyrJPF8TJ1vXNsam3Fxnl+aLxC25gUbMpR52kC0bCtupya4ylSoqEwCfn6m7MGrqdc5CkR0xKfEHris64np61+eP4Cjz2zfrcTT6bVOh0VMJ2covVhOTMrQ5yHK/UaiRp8HE8F8usYyUHQgaufQvavb3RbgCtqwwfX1toaJEVwxn+Uo4FVuB9AUXs3hIWelMZB0WauF1IjFbpnkrimbJOhhexzswGwjSapDQxJj/I6vuYdaCuHy2KcZ6d2q8WO0BkFHsvIuGvxviFPsV/KkqJtHC3Y/DFY1fpC112paQXM4qMPV0sxyzQe8n15rNQpcIroUjb/3qJz27E8DvNSaJ2q4D8d2TcqEWh",
@@ -65,7 +65,7 @@
     {
       "pack_id": "fresh_aquarium_feed",
       "pack_version": 1,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r18/fresh_aquarium_feed-v1.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r20/fresh_aquarium_feed-v1.pck",
       "size": 211628,
       "sha256": "60a039713be3a64f0543a16a153461ca55ddd87221f0d5ee402e08fcd64a3f0d",
       "signature": "H+MdRALDfW2i8MABUlXRwg+fnPbgWhTOmUxoDz9PjoLlAnf9Xbw8k+gIURGtnQmPeTBMoqszpGcOL7g+PWDugvPPhNDNZfWCpPv6qSHTW4tzwImzQVgPoOYdSoeudzcNNES2BeLaEDe+lmUC7JdGrvBZZCCx0UB5hFW8RJUjadS9VUyZk/dkVIRCe+z3/HQiq1ZTNLgljXInrm93cY+oTyO/0BJVesn1szFGgc6wc0ja5kdgKuyHXxPVMttyY059UBW0IqkZcbd6Z018ET2NnGLoVPCHpratkrIsgpnnToqgCZSuASLucph481STTaCNb80imx5QOTQ81yQ1KfUrnYah5A2RTfgwb7B0kwDpwJ7j9HtBZEW3KoOwT/QrWo0UQJ0ajEnxjG/UMjRyqO6QQlMEHJ7agUOz9OSP9BYtN/DasNH/zQxShbjFNw34s6SXcIFtkRYbtfbWhYhU6w07nOoSx7O9aDmQGMidCY9us215c+dde4HTMu+7w+sK2405",
@@ -78,7 +78,7 @@
     {
       "pack_id": "candy_ornaments",
       "pack_version": 1,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r18/candy_ornaments-v1.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r20/candy_ornaments-v1.pck",
       "size": 192284,
       "sha256": "bd3919e5a6da945245e1ea36cf3316def3ad0e01277dd893758ecace57716ac0",
       "signature": "VtQEihJ65AOhXVc0IlFx1BPHd18W6o5HnWrIvSMsb8/KS6RvScC3Z7z20c/5DWlSRjM8N1n87sI9JhjfTjyY5u09AMsWNqIH38lTofZ5ZtXin3fCBqTDPLLWyFEtgqIJyDuW6Qj6PiLJAOeuP1VP65EL3r6JRSEW3mSBAOvVd73dnxkv7xAhJsh66oCj6liOBBtb7JwxUfcygw47BPmYReocvEjjCn4XqSQyVcDZC6y4vd1fCessjOLJpafYHg1eMY2fbJM7XGA1cYc7EZkVW36FIpFaYiQOKyPf1V5k7o1K//eJZhERtclUDD9qNh6VYe1S6qUOi92ZNPOWs7/sa0sICBYxZp1tNyo3j9jHQsYmpcJBU3/aCWNTzlSgLmpUb2hTG+X4+6bFP2t3xRMel12Jb4D4r4Lq3j3xMC7Xn35TWnVMV010whopya2XErjFky8b/domh++pKtQcSnJDpVS7FISHGkXg+Q4mgy5F2U1uMGpLpFIla/w+VFo0dNwU",
@@ -91,7 +91,7 @@
     {
       "pack_id": "candy_workshop",
       "pack_version": 4,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r18/candy_workshop-v4.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r20/candy_workshop-v4.pck",
       "size": 2210412,
       "sha256": "2cedfb2abf9ec59dc2ec1f09dec7383dc98e28b2fbb733a4e3ea5bcb7607fa46",
       "signature": "TBnyDJntpYFxlKDDA6u43wNGhLswZzybkXnYDNrbtgevsb3ytHbOp1Nl7N+h3POtGkBIfN78UtBRjlUEjbhVPfx6OzObt4woB5jrrQyKuldzcEFIdKfD5RydqEa7HmMas0mAz8lR3CeY+BN5l5jx9ygphrWwKDENDWaYrhhJCSpGw6lMBbjJPT5oAyslR4gCH7lBY+E5LH123d2l8BCFkDQFsyrpgRxDcc+HBHTBx/aJKMhlSW3fx3aGAsbvMbGvV+Xwzl7xuWAVsbWl3f5dOVJyNQE4/+Kus8mn75iYdudakjPD8yVdevaVmcOdaRk1pkh2hYvIub6FhJ4mEwXyA1zisxz1Nb7hDhKN+fbfw7A+uOfrqvrVgFOzPAYK9Z4I7qOh4OujOdTLhxPv9WgH9mMcz5X5+eQX/WtOxP4ivP9wCY9qB0Zu3ALzHRiAwORDzzhVj/pZW0Y/uNBexsXOC6z5+JZ6zBUgBvypqml3C1LRlQgyamUq/nRp5jL7H2xN",
@@ -104,7 +104,7 @@
     {
       "pack_id": "small_barb_collection",
       "pack_version": 1,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r18/small_barb_collection-v1.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r20/small_barb_collection-v1.pck",
       "size": 874976,
       "sha256": "97cad8389f102c7af144b4e692c95063a485cbe91ff818bd2555c232e4d71b89",
       "signature": "rPypmw3YprXkjecFEYLgfFdob62l2UCYaCE30Y7Wj5a6Czmad4XkOm2eUfTVBGo/I7oN1TY4pas9T4slwoq+0OEwNC4CY/aT2sBNlWKx3y74EI5CqkwIRME236vL7/Hy/gAUkd6KlFJ5l9H5wsvIdG8EzeZMSWUfQc42zA6pl5WFKOa7vqAuaMaEehdmD61wi6YK6DTuwD+OvwgTxr7MPPx1nWbpN+4PTvqeC2++TzSkP1UOffCliRfi5rsSdAIykYSMEY3wJlZ6MOH+S5tagn1rTYDUKh3MGb4xKtjE9mnkN+CO6fE7fy8NjviqFCvp6boGaOeyQ7pwV58S3JQ3EE3F8dLSavjwft//MJhhFVZQTV4TvEs4Hq/2ZrH2a8Rc1Uj8yRjnyUXd06p3JpqpnQT01XNx+ojd/2bbPCF7uuZFM+GSh6hK6jeQmxrmL9giTObGCl3g/A7bIUSSbf3HWcDAoO7PXruXnSO/Qg/qONxvV+bV3xWjBxD/wujVUCax",
@@ -133,7 +133,7 @@
     {
       "pack_id": "christmas_2026",
       "pack_version": 3,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r18/christmas_2026-v3.pck",
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r20/christmas_2026-v3.pck",
       "size": 9253812,
       "sha256": "19b607c1a9cfef8b01d52860fe217477127426c6d4d72c1a74eb22ed4552848b",
       "signature": "tr/m6zDYmm1tZt/mhjBWZmwgDCtHaHVODPuA7g8qEcrAx/5k+K31TVoYqG13plYD2aPQKsAQr5USkZsLgqW5LDYQ2RoZGZMWCeaigMbEpXXKNP9G+moDaD7m0GKa6EdO9P7ScScwnKSNTUcB+nf3PvHnhxh4oTKcHyhE/wMMxhvf4e5/PuO0SDy2Jikhi8K5TsZ5y8Wuq9+N9QrUDbWvugtnx6zMxlzmhwQF6Hobw1eBFqiL09auDhOUSKGpOhMV08RaD0KpFNDZCxDA4x3w2dSO2qnp9iiIIoEnseFaieboCVa2xhVN+RIjTb7tnTyPDmhFtiKETRCRww2fLVpokFMKPwaHWKEVhxRzrO1y3RPI5uRGqc4muUFgweWxmGDSzc8E2IQTFNIzRrGH/NTlUQXQbLuyep8aseKHQ3qJ4K5TAHL/v/xcaR64ULxmWRQ8glOBOMWCnbeb78hpYSYjafF4vVbqctW6ilf1CeG3+OHrqVRWa6zykZd6oTvBp9Ee",
@@ -178,7 +178,20 @@
         "res://dynamic_content/christmas_2026/assets/winterberry_red_rotala.webp",
         "res://dynamic_content/christmas_2026/catalog.json"
       ]
+    },
+    {
+      "pack_id": "snowfall_2026",
+      "pack_version": 1,
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r20/snowfall_2026-v1.pck",
+      "size": 90452,
+      "sha256": "e91fa0a0a69790b3a4d1eb9d6f1cf346da497dd489d4eac7eeb761601a95e292",
+      "signature": "Fuq6YI86W7AeVOay9Zyj/Y6DkZhY7QJ0584E4L3w1F6dlJBUQ3p7ks+lSs4l5ikIUQXOXSnNg7zROmqtg6xLokuzflJltAhciMVhzCseyGVDVHZ1YITc4XJsN3VMMlex/y7C5bauOtPYOM0ro+Q36bMavtJTxVcf+mOZUpRdZ00Fcsj4pxsIsy2NVL8Ejj7Os8CPmrZNU4J+CYEKI7P5+lY97SwX4I6RpKFbX/t9Q1dyKnArjoFS+qTcBxRVulxjMYUAvlnbHl0CegntfjvpYywurnjDvDOvxDF4bCemP8hdzBBtyyEEj4zKiA68QcoQmZOsaW2RE5K3I4MSys5pi9pwV8oTCVzeV5z/cb6azhEc79by8h1aibTxla2AJk/pkADrVADQz57+5JlowJOag1jCcKBMqIoVwE0FJA8C766sFi4r2IBEDwmZyxaXodT1Yir/JlnkSgLTY0sliAnoi70n744VMUDprxkBZoj+fvLfrwskIKnYNmPJvsgabVxS",
+      "files": [
+        "res://dynamic_content/snowfall_2026/assets/blush_betta.webp",
+        "res://dynamic_content/snowfall_2026/assets/mist_guppy.webp",
+        "res://dynamic_content/snowfall_2026/catalog.json"
+      ]
     }
   ],
-  "signature": "xBkUFCzW9zjZr0AQL2htAsxwqfAJCeROeY+5bCrzslg9I44ke6LwmbYFXgPiYR8Gd8x7g36oHE/q9Rv4gA9qX7OWto+06qhO0yxSjBKNQe2UsyCORRabPM/hkPMabkdLD16YuZcvzOt++UcFJadrazsfvRm1vGX6gK/ICXm6lHHxR/QfdGuqRAvBG8LreCn7cZd8DgIZntBALqVAP8Q8O9eDZUIcElOnHBk3Oa0lkNgejApo4D78NgdSxzPSJds7MHTFrzJG0Q0RTAoHeNposI5NrmSaveNs5PI314/210sb+bRumqLrTYIHTddYgJs1ZfAGJ3v/mHYLlYhe8Qqv9zkuuqvenBT4WuxhEhhTy+iPqMI1szq6dCTUci/FfODyphF6zHsE1kz9zvbIyMOtg7/AUeq3iN8tA0kJQo7jpl1fO20kpdjp3rLQ1zJJ6S5m2ehcfHE6XHZRM+GOFcXaSpWFLhYWQ8+CkOnER5ebukHrDt4Me+fRS0JLvtSwgixj"
+  "signature": "OJkCR7kw2+nj1rnIkOm6ftxVjy4mOp3n19XjwxPZwuRnJhGqY6ZHdxNrMVUf8uJArXkfNkW5MxpZA5ptNBXQhqdct7rBi2hBUFFAC3iNqJKnuiNPfLj9F7JjsPMCGhp74IWMrGzVOyVOTNdmLEhLpnz4nlkDsK89DRGRDJR5MBL1YKPj0XZxw92kvRVDVI1mz48YFta9yt8tAgYfkavoWa5DPMYpFNLl8cC3nXDkwYM1v2VIm5a274WsJYdRPXfnYjK54MerVx7CrAMJqIzRN8AtPtr/HufBI3iBFcvx1L6vAHMqjzbj0xWC1+4iijy7h01SF77b++iqJ1JIOcHekc0JEbZ2rCxKj13fau5DkWfoy3YyCyYz0L3nyCJ1p58Z/EQ2eJfx6+25+iRlFDskGjDRo6akUywDwinNUIvnT/0KdaS0yYOB6mU59TmjJqXw3cEirY5NUmXr1trSNXWOUZHM5kdd0A/yu1cB5Aq0Hg5f1kOHEU8/qqLV5YdNWWW+"
 }
