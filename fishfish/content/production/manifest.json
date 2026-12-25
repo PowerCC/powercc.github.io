@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "revision": 19,
+  "revision": 22,
   "minimum_app_version": "1.0.12",
   "catalog": {
-    "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r19/catalog-r19.json",
-    "size": 179122,
-    "sha256": "3b96d6787658456597461895879f1f5bbb182f3b6d1daaee9e215563b9218cc8",
-    "signature": "QZLKgq3b7/1iNwHfjkwZ51OLP41iAUu0bbNOcpg4XmRzqyTt1Ub06KHGe71+CY8/bvsOBI7f/UkCKQMt4+YyjRfTe+EvysfrBjgjaqHIyQNDo5O3+RcjJDNGSWnZ47X7LUTwh0lq55yQtwnECpAvOkRRuYDDHu63Uo1XImknaBr/eBpyIML4Tw1mDg1h2YT4srsbaFera7jpsCeCdBV+qc2isW4oF+rWeM400dRWYrzZa8MYva8d2x8KEHh159xV9EmEbIy+ad/ZbaLzEvcoziE0AelPzuLZ3FbcLULsXq7PqrLlAaaa4cRbRAtDVXyXVrS74i/z8/GdIjumIwuf0p/ezEhpYiq/73oRPIXqT/P1/wvqTMUNM/NWVw8uzitMOUMd9TuwVABBbnjboVHpnMARAlMtcINdBbBPOQB/Amo1f7u/F2/FbwJaRbbQ0MFnT3CfA4RQVasQAD57vom9JMAM9xzAOLw7fHem09NIdUsfuMac574L6xZpAUUhl4BR"
+    "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r22/catalog-r22.json",
+    "size": 194981,
+    "sha256": "7effdaea9bf0247d25a8791662ff78d0fa86c253ce71260066079a1754f9a95b",
+    "signature": "sB65l7HR9kaxR1V2n0A6OP9uKYW0UG9vew9jR+VJPuHQN0591FAOiFsij3A/6NuCYi9PU411EpdaVQaae/XpyqWul7FOkpq9Yy2Hz1yIbllE22NrxIcXbiWJYwTS2ZRL5tDoQaDbAJ8zemXLexp/J5dPj7TxdPC/5GaCi20Ey7dpxXYOdpgZ3n3iMu/IWAyLkrVS+Sk94jTc8Ue37s3CVm1SdNsDegvYpFRDD+3pbYR0HY0N7cn46RfT6ES0Rv+elLMVzpTocvgbEh6Y+Qr4GgwvZH6DvYD4Dvc3gQn8f3f9dCRveyEm9Ud5+OnOwvCYkNItzNzL7+9PxWqjARlMCzFGgFT/e5Xs1koO8vtrDMoCsIqTfjhSGnMUQyT5RWlGu7Y3ol/FwzdC1tvh6k/wEIe4aONtPlZQXZ2ftil740L8M9jqlpsKCTS8VQIyol3PyA8x3Lkz58KfosyjGEJMga4KxFDb9NHzq78FVsUasRTJU05SH2q8CCgDJRjho08M"
   },
   "packs": [
     {
@@ -166,7 +166,24 @@
         "res://dynamic_content/christmas_2026/assets/winterberry_red_rotala.webp",
         "res://dynamic_content/christmas_2026/catalog.json"
       ]
+    },
+    {
+      "pack_id": "snowfall_2026",
+      "pack_version": 2,
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-production-r22/snowfall_2026-v2.pck",
+      "size": 201064,
+      "sha256": "5dd81344fefa40546305a87ae4f6bbf770ef17961afe6fc430cc64958f7a539a",
+      "signature": "FNG6+444q6w9VYG3lWRh7KxCHNG0BG59uyq4CED2DknlinyG9OD361CLE+zdYIiQwX7CXZ3Ru5vGeniz+M5NgkExNXMWoKMOglM7l2n0n7KWtlBb2LQzjW/v12W3mWveiXrGvunJileIsFfc3cthVKgydK2uSZLqeNcCjGGeBfYnr9aV1sG568QcjfjJRdMyo4l2zhLAOPY6wZQ0NJyxMptbKBYyyxwUY8RJrtgaQ63GEQw1NipudFT6K7W4EvRvMtjkTMzzr12FTWwNzo+Sq3NRuZ4wgVgmEp/mMb0Ek9DcrmkLngPp9U+ajwF+6DBU88E/Chrp3pHz1f7IWKlK4UIOcWXHzlFMlF/3w+2TUIEee7oJVX8zZT15zaer+GeX01nRqfonrXiWI2GyEW/mDXNjM0l4CQ4vYu9lK1Wzv/+5WLJ76Gxg31LI6QSQcpCOMCVsPjMqm5omwklygi+MDihyH3eoO382lr5z6M1Wm2wqWrO2J53HkrOHhBhnSlHf",
+      "files": [
+        "res://dynamic_content/snowfall_2026/assets/blush_betta.webp",
+        "res://dynamic_content/snowfall_2026/assets/blush_betta_fry.webp",
+        "res://dynamic_content/snowfall_2026/assets/blush_betta_juvenile.webp",
+        "res://dynamic_content/snowfall_2026/assets/mist_guppy.webp",
+        "res://dynamic_content/snowfall_2026/assets/mist_guppy_fry.webp",
+        "res://dynamic_content/snowfall_2026/assets/mist_guppy_juvenile.webp",
+        "res://dynamic_content/snowfall_2026/catalog.json"
+      ]
     }
   ],
-  "signature": "KLnE1gSJtjOUGYGSNYr3ZQYXbgo2L6afin/1xGA1uVOy3pv+pNHW2lYg1an+tz/rcQ4RMjLlnWr0EUqFBrni6ipfaTrTtwSCmCHkfgv/t/8nBQM7E2dUFM17YYFz9Jqh/NWE2j4YsXEChPP3HY4Uw4BT+W/gxzxdZfKotE4ZGFCx6j7Cgsp6M4ngBUbGJzt0996Wplku8hcLY6iNqHVv0zfoapM/FpqMdDKsPk4em/32J/SnaQlOm6aTGUQgZ6ouB2n/C6TbWBf58Yy3oJJaow4ILNMHHhAKec4bvlU6Kk/Go9NpSNQiubPx/rm1h5uXNM5hivB+HWR0/6gHo7ln5CzOSri5nO9vlImCBzFNTWH3uw4rjYpLSAX+s5Eu2wny2KBQ+0a2liq/UNRjnHNw+v6N5wEiSPrCju3V+xY9w2lsU9/86z05h99RHij+4aM2FDloBmYLlqgSSxsTVjKc05avsnaz8Q7Fo73qFHeA/8V+Z6bXE5SVs44xuqajMFJY"
+  "signature": "AeV8+inHrAcTPsDChH7DHXyhK/OBKxkVB/DmRBbHswBIcq8mQSZ6M0nCueu2whqRZ/Vu+f8S+GNt1tWuDBL+ZFnQeaTt0fTOU68zWbVQa7D7b8OldlvzbgNbbw3VVp8gbuP7/TkQB4v080ZUh24vo8lU37p6oH+OuNx2XVh7eTbxlmAcJbiH4kJ/d1J00Du69lwoBj/LFHJl/pkmTOMDlNlVknEQqW5WgnBVTYhilCCcSQ/pCFcjN4wHZd2WI+PbAb+n4N/3Uph+K3J9VYZRjNpiMl206sHNvjlwIEKXw4iaNBkQinHDEFdgofSN7Z+CQAKjaYGuAdXHv57dJfTYzrdfEtN5uME3jxNhlcXYQ/C2zZxUfS6aQ1JPK2ft+W0v8ODuAy5QQ4mAHE00Mx8gtL28sXoeYLqPVyHttltDcfGJDpwjiDSmyGowWNGxabJKjzKmWiq55/wkA2wjoYzIlP6GYQBFqRYRGbBut6ztRKO+a2QkTprug22YmS243sFh"
 }
