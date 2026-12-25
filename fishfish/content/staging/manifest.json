@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "revision": 20,
+  "revision": 21,
   "minimum_app_version": "1.0.12",
   "catalog": {
-    "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r20/catalog-r20.json",
-    "size": 194360,
-    "sha256": "1dfccaa47f47fb4708e41bd41b9267dc16b0d2202bf8fe8c7bbfa60b7d0aeb56",
-    "signature": "ZguLywRP7lw+9CShC7E+/cmywdaGWEJfMJA2sbb1rJ5j37yi+jyKu/CZ0a7/HrETETdwD9JkyzZQHhZESsQZA1z5clhZ1GfGyHz/lj8vPN11EWirz7kSRamS51dUPYn8qwnTZsmTJMmdflbHa+CsUeG0C4U0CUksEyew1r3ETRzygrTj8erlOn5SJTF2A9wcxxqTI9zXBQYH74Ocugv25J/k3lax4Oi6rb+eLpfwYAHWTurThoJC1Rr08/HOmOlmLJyW1UJ2MCgGx5eJMIfG8VHx0MXUNWE9Ntvlh4p9bCi3EeiFkzOYmvx7pjnQ0Sl/Hy/EyNz2g3gv5BZo+YvDbM2gmMIIQ/U8bBNekHRCD/r6BQrpeKzVMiz7JBDWL7mX8HUZBqUfy+/RnBQ72FYIf9Cg2TA2kT905DYFYJhcFJGKks2MbhTN7vgrovB6fLkj9y5UYlS1Vb+SSGeojN65yigOd1mVPrB+8pQjcIi3jq3DKG7GtpSA/JRnKD7kROHy"
+    "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r21/catalog-r21.json",
+    "size": 196523,
+    "sha256": "13871fc55d27c10c60aba7a8c8356015a3ea74a5f69b2ff38c3955bd1fb92b9e",
+    "signature": "AwV0wCNqtY2D1tWNBWAlZKS/1njRvMeFIwg4aXIWW4JtcYfAmAcaNFDz0T85DFwwgB9/aVi5wIdqhW+OdAwravPvrmiV+/GuQzYieFeQl+Z0NBjUECkMrTLivGmS35ZcxFFVpZ2QJLdFw5jyuMkeVPpw6LW/qIdlJwmyWfJy14k7Oo78YroAz0GutvS8HAfxfaLzv3BSRYRDHsTO9RqPoaA2ga5XBQS3nQO8/NTFFp05EbJ/4H6jOpGrTsOGvgDV5cr42CM66N+M32tuvVE9kAJ9BES5l0Wr8dTI2VPxh21mVeEjSjlR9Nn8belt/B8AuPE48lQsT/c/JwtWdGeu8mi9eflPfpFvdfl4fBvedf6620/RaeLuvI7+HHXU2v6wKxhFEiIWpJncE/OTEYY8eaoShD+owLLwV3bI30ADA/S5kXlANm7J1qRRTH8/kr/VHmNWzBQWKrQwEiwLt9CAsha25OSrV40M9nn6BOEbEdC0k3dQvFtrBERQDiVwdMa0"
   },
   "packs": [
     {
@@ -181,17 +181,21 @@
     },
     {
       "pack_id": "snowfall_2026",
-      "pack_version": 1,
-      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r20/snowfall_2026-v1.pck",
-      "size": 90452,
-      "sha256": "e91fa0a0a69790b3a4d1eb9d6f1cf346da497dd489d4eac7eeb761601a95e292",
-      "signature": "Fuq6YI86W7AeVOay9Zyj/Y6DkZhY7QJ0584E4L3w1F6dlJBUQ3p7ks+lSs4l5ikIUQXOXSnNg7zROmqtg6xLokuzflJltAhciMVhzCseyGVDVHZ1YITc4XJsN3VMMlex/y7C5bauOtPYOM0ro+Q36bMavtJTxVcf+mOZUpRdZ00Fcsj4pxsIsy2NVL8Ejj7Os8CPmrZNU4J+CYEKI7P5+lY97SwX4I6RpKFbX/t9Q1dyKnArjoFS+qTcBxRVulxjMYUAvlnbHl0CegntfjvpYywurnjDvDOvxDF4bCemP8hdzBBtyyEEj4zKiA68QcoQmZOsaW2RE5K3I4MSys5pi9pwV8oTCVzeV5z/cb6azhEc79by8h1aibTxla2AJk/pkADrVADQz57+5JlowJOag1jCcKBMqIoVwE0FJA8C766sFi4r2IBEDwmZyxaXodT1Yir/JlnkSgLTY0sliAnoi70n744VMUDprxkBZoj+fvLfrwskIKnYNmPJvsgabVxS",
+      "pack_version": 2,
+      "url": "https://github.com/PowerCC/powercc.github.io/releases/download/fishfish-content-staging-r21/snowfall_2026-v2.pck",
+      "size": 201064,
+      "sha256": "5dd81344fefa40546305a87ae4f6bbf770ef17961afe6fc430cc64958f7a539a",
+      "signature": "FNG6+444q6w9VYG3lWRh7KxCHNG0BG59uyq4CED2DknlinyG9OD361CLE+zdYIiQwX7CXZ3Ru5vGeniz+M5NgkExNXMWoKMOglM7l2n0n7KWtlBb2LQzjW/v12W3mWveiXrGvunJileIsFfc3cthVKgydK2uSZLqeNcCjGGeBfYnr9aV1sG568QcjfjJRdMyo4l2zhLAOPY6wZQ0NJyxMptbKBYyyxwUY8RJrtgaQ63GEQw1NipudFT6K7W4EvRvMtjkTMzzr12FTWwNzo+Sq3NRuZ4wgVgmEp/mMb0Ek9DcrmkLngPp9U+ajwF+6DBU88E/Chrp3pHz1f7IWKlK4UIOcWXHzlFMlF/3w+2TUIEee7oJVX8zZT15zaer+GeX01nRqfonrXiWI2GyEW/mDXNjM0l4CQ4vYu9lK1Wzv/+5WLJ76Gxg31LI6QSQcpCOMCVsPjMqm5omwklygi+MDihyH3eoO382lr5z6M1Wm2wqWrO2J53HkrOHhBhnSlHf",
       "files": [
         "res://dynamic_content/snowfall_2026/assets/blush_betta.webp",
+        "res://dynamic_content/snowfall_2026/assets/blush_betta_fry.webp",
+        "res://dynamic_content/snowfall_2026/assets/blush_betta_juvenile.webp",
         "res://dynamic_content/snowfall_2026/assets/mist_guppy.webp",
+        "res://dynamic_content/snowfall_2026/assets/mist_guppy_fry.webp",
+        "res://dynamic_content/snowfall_2026/assets/mist_guppy_juvenile.webp",
         "res://dynamic_content/snowfall_2026/catalog.json"
       ]
     }
   ],
-  "signature": "OJkCR7kw2+nj1rnIkOm6ftxVjy4mOp3n19XjwxPZwuRnJhGqY6ZHdxNrMVUf8uJArXkfNkW5MxpZA5ptNBXQhqdct7rBi2hBUFFAC3iNqJKnuiNPfLj9F7JjsPMCGhp74IWMrGzVOyVOTNdmLEhLpnz4nlkDsK89DRGRDJR5MBL1YKPj0XZxw92kvRVDVI1mz48YFta9yt8tAgYfkavoWa5DPMYpFNLl8cC3nXDkwYM1v2VIm5a274WsJYdRPXfnYjK54MerVx7CrAMJqIzRN8AtPtr/HufBI3iBFcvx1L6vAHMqjzbj0xWC1+4iijy7h01SF77b++iqJ1JIOcHekc0JEbZ2rCxKj13fau5DkWfoy3YyCyYz0L3nyCJ1p58Z/EQ2eJfx6+25+iRlFDskGjDRo6akUywDwinNUIvnT/0KdaS0yYOB6mU59TmjJqXw3cEirY5NUmXr1trSNXWOUZHM5kdd0A/yu1cB5Aq0Hg5f1kOHEU8/qqLV5YdNWWW+"
+  "signature": "T371BIQklv0ROcRtU8iWI5qCxkbxnfpYADkkYVCpAunBWxM4vX85JKyit70mKl63QAIO/irrgfk2uANuRdqNSb2mWXkxTAs2QH8rGw+5l8/+zwVu7D/oKm8kfre0hNOJgUuwneIJv3GY62D3RK7Wj7cw0jEEroe+CUEEv7VlQ6/TVPdeVFXfUbA1pqQGN0cqYeV4if9/cJSTVgSFzHqkxDgqwlCXzkfnES2YGL5UFX8cjHUHVBc9rUJvoSyQXB1lWnKPDNA1kLIKbwDP0esTQFS72+qOgmeaH7reUYozbHI9plCsWWt2yivDEnEL5aPhVgzJTyPSgXWyq7V48XanfniSqMhpdITO1uehIu0rSxM/KzwuQK6GdMsvjcNxUvQz0OcBJTzjrY8FQS6n9iBJABkqE8MB5h3xfSuxR6qfxQXw4joF/8mrfZcGHqXWjpILXtgHE6edlNzxIBw9xHw08kWsmgM/yakkQFZjvviJImaOrfbaJ/R10kacH9ejL72I"
 }
